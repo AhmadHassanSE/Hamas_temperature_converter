@@ -7,7 +7,7 @@ pipeline {
 
   parameters {
     string(name: 'BRANCH_NAME', defaultValue: 'main', description: 'Branch to build from')
-    string(name: 'STUDENT_NAME', defaultValue: 'Muhammad Sameer Mufti')
+    string(name: 'STUDENT_NAME', defaultValue: 'Hamas Naveed')
     choice(name: 'ENVIRONMENT', choices: ['dev', 'qa', 'prod'], description: 'Select environment')
     booleanParam(name: 'RUN_TESTS', defaultValue: true, description: 'Run Jest tests after build')
   }
